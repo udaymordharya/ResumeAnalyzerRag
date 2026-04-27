@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume Analyzer</title>
+</head>
+<body>
+
+  <h1>Resume Analyzer (RAG)</h1>
+
+  <!-- Upload -->
+  <h3>Upload Resume</h3>
+  <input type="file" id="fileInput" />
+  <button onclick="uploadFile()">Upload</button>
+
+  <p id="uploadResult"></p>
+
+  <!-- Ask Question -->
+  <h3>Ask Question</h3>
+  <input type="text" id="question" placeholder="Ask something..." />
+  <button onclick="askQuestion()">Ask</button>
+
+  <p id="answer"></p>
+
+  <!-- Analyze -->
+  <h3>Full Analysis</h3>
+  <button onclick="analyze()">Analyze Resume</button>
+
+  <pre id="analysis"></pre>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
